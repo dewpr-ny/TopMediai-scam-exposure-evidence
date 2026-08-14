@@ -98,3 +98,42 @@ The most disgusting part of this entire scam is that I am a paid VIP member. Ins
 2. **Credit Card**: Call your bank immediately to **Freeze/Lock the card** or block international/online transactions. File a chargeback dispute under **"Services Not As Described"** or **"Fraudulent Phishing"**. Show this GitHub repository link to your bank as solid proof.
 3. **Google Play Store**: Go to their App page -> Tap top right 3 dots -> **"Report as inappropriate"** -> Select **"Financial Scam"**. Paste this GitHub link. Go to `://google.com` to request an official Google Refund.
 * **维权自救**：立刻取消第三方代扣授权并申请锁卡。向信用卡或 PayPal 发起 **Chargeback（拒付）** 申诉，并将本 GitHub 仓库的链接作为黑产欺诈的铁证提交给银行，银行会强制判定商户败诉。同时在 Google Play 上对该马甲包进行“金融欺诈”集体举报，彻底端掉其官方背书。
+
+* ---
+
+## 🚨 New Suspected Scam Mirrors / 新增嫌疑馬甲域名矩陣
+
+**CRITICAL UPDATE (August 2026):** As the primary domain `topmediai.com` faces massive international bank chargebacks and fraud flags, the backend team has initiated a "Golden Cicada" asset-hiding strategy. They have cloned their backend architecture onto newly deployed domains to continue harvesting victims.
+**緊急更新（2026年8月）：** 隨著主域名 `topmediai.com` 遭到大量國際持卡人申訴和拒付，該黑产團隊已啟動“金蟬脱殼”資產轉移戰略，將底層架構完整複製到全新馬甲網址中繼續行騙。
+
+### 🌐 Tracked Deceptive URLs / 已鎖定的全新馬甲與偽裝鏈接
+
+1. **The New Major Harvest Front (最新主力收割陣地)**: 
+   - `https://www.topview.ai/zh`
+   - *Technical Proof*: Shares the exact private AI video core engine system names (`Seedance 2.5` / `Seedance 2.0`) as TopMediai. They are utilizing a newly registered entity (`TOPVIEW PTE. LTD.` in Singapore) to bypass legal restrictions.
+   - *技术铁证*：新域名完全共享了 TopMediai 獨家的私有 AI 核心引擎代号（`Seedance 2.5 / 2.0`），他們正利用新註冊的新加坡皮包公司（TOPVIEW PTE. LTD.）來逃避 Visa/Mastercard 國際金融組織的風控黑名單。
+
+2. **The In-House Rating Shill Domain (自建洗白與偽裝評測網)**: 
+   - `https://cike.ai` (此刻AI)
+   - *Technical Proof*: A classic domestic black-hat SEO trick. The parent company created this fake "independent review platform" named **此刻AI** (`cike.ai`), purely to publish positive reviews for `topview.ai` and manipulate Google Search algorithms.
+   - *技术铁证*：境內黑產典型套路。母公司自建了一個名為 **此刻AI** 的虛假獨立評測網，自己在上面給自己的新馬甲 `topview.ai` 寫吹捧軟文，在谷歌上做虛假背書來誤導消費者。
+
+3. **Affiliate Distribution Navigation (分流導航推廣站)**: 
+   - `https://woy.ai`
+   - *Technical Proof*: A secondary directory landing page deployed to batch-generate localized tracking traffic and obfuscate the final transaction trail.
+   - *技术铁证*：二級分流站點，專門用來大批量生成多語言的推廣引流頁面，企圖擾亂國際風控部門對其最終真實交易軌跡的追踪。
+     
+4. **The Enterprise Source Backbone (底層技術套殼源頭官方總站)**:
+   - `https://www.byteplus.com/` (BytePlus - Enterprise arm of ByteDance / TikTok)
+   - *Technical Proof*: Irrefutable architectural proof. The scammers are white-labeling and reselling ByteDance's official enterprise AI products **"Dreamina Seedance 2.5"** and **"Dola Seedream 5.0 Pro"** hosted on BytePlus. They built predatory web fronts (TopMediai / Topview) around ByteDance's API to run unauthorized credit wipes, identity data leaks, and fake Zendesk support phishing schemes against international VIP subscribers.
+   - *技术铁证*：跨國反詐終極鐵證！實錘了該黑產集團的所有 AI 模型完全套殼自字節跳動（TikTok母公司）海外官方企業雲 **BytePlus** 正在發售的 **"Dreamina Seedance 2.5"** 和 **"Dola Seedream 5.0 Pro"** 模型接口。他們用字節的技術做底座，在前端搭建流氓網頁（TopMediai / Topview）對付費 VIP 實施惡意扣費、隱私倒賣和冒充金融機構恐嚇。
+  
+5. **Paid PR Washout Matrix (付費公關軟文洗地網站)**: 
+   - `https://www.aiwebtribe.com/topmediaai/`
+   - *Technical Proof*: A manufactured shilling article created to artificially boost Google SEO authority, publish falsified "4.9/5 satisfaction rates," and manually push down authentic user exposure threads regarding credit theft and billing traps.
+   - *技术铁证*：境外付費洗地軟文。該團隊通過在 `AiWebTribe` 等外圍科技博客投放虛假公關稿，捏造所謂 4.9 的高滿意度，以此操控谷歌 SEO 來打壓、掩蓋真實受害者的血淚控訴。
+  
+6. **High-Risk MCP Data Harvesting (高危 MCP 數據劫持風險)**:
+  The new platform `topview.ai` is aggressively pushing an **MCP (Model Context Protocol) plugin** targeting advanced developers and creators using Claude, ChatGPT, and Cursor. Given their documented history of identity data leaks and phishing impersonation, integrating this unauthorized MCP connector presents a severe supply-chain risk that could compromise private AI chats and linked e-commerce credentials (TikTok, Shopee, Amazon).
+  - *安全警告*：新馬甲正在瘋狂推廣名為 **Topview MCP** 的插件，試圖寄生在全球創作者的 Claude、ChatGPT 和 Cursor 賬號中。鑑於該團伙此前有嚴重的惡意倒賣隐私、篡改數據及偽造官方郵件恐嚇的前科，強烈警告全球用戶切勿安裝其 MCP 插件，防止其通過該管道非法竊取你的 AI 私密對話以及綁定的 TikTok、Shopee 跨境電商店鋪的後台核心資產數據！
+

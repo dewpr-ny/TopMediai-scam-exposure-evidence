@@ -122,18 +122,25 @@ The most disgusting part of this entire scam is that I am a paid VIP member. Ins
    - `https://woy.ai`
    - *Technical Proof*: A secondary directory landing page deployed to batch-generate localized tracking traffic and obfuscate the final transaction trail.
    - *技术铁证*：二級分流站點，專門用來大批量生成多語言的推廣引流頁面，企圖擾亂國際風控部門對其最終真實交易軌跡的追踪。
-     
-4. **The Enterprise Source Backbone (底層技術套殼源頭官方總站)**:
+  
+4. **Paid PR Washout Matrix (付費公關軟文洗地網站)**: 
+   - `https://www.aiwebtribe.com/topmediaai/`
+   - *Technical Proof*: A manufactured shilling article created to artificially boost Google SEO authority, publish falsified "4.9/5 satisfaction rates," and manually push down authentic user exposure threads regarding credit theft and billing traps.
+   - *技术铁证*：境外付費洗地軟文。該團隊通過在 `AiWebTribe` 等外圍科技博客投放虛假公關稿，捏造所謂 4.9 的高滿意度，以此操控谷歌 SEO 來打壓、掩蓋真實受害者的血淚控訴。
+       
+5. **The Enterprise Source Backbone (底層技術套殼源頭官方總站)**:
    - `https://www.byteplus.com/` (BytePlus - Enterprise arm of ByteDance / TikTok)
    - *Technical Proof*: Irrefutable architectural proof. The scammers are white-labeling and reselling ByteDance's official enterprise AI products **"Dreamina Seedance 2.5"** and **"Dola Seedream 5.0 Pro"** hosted on BytePlus. They built predatory web fronts (TopMediai / Topview) around ByteDance's API to run unauthorized credit wipes, identity data leaks, and fake Zendesk support phishing schemes against international VIP subscribers.
    - *技术铁证*：跨國反詐終極鐵證！實錘了該黑產集團的所有 AI 模型完全套殼自字節跳動（TikTok母公司）海外官方企業雲 **BytePlus** 正在發售的 **"Dreamina Seedance 2.5"** 和 **"Dola Seedream 5.0 Pro"** 模型接口。他們用字節的技術做底座，在前端搭建流氓網頁（TopMediai / Topview）對付費 VIP 實施惡意扣費、隱私倒賣和冒充金融機構恐嚇。
   
-5. **Paid PR Washout Matrix (付費公關軟文洗地網站)**: 
-   - `https://www.aiwebtribe.com/topmediaai/`
-   - *Technical Proof*: A manufactured shilling article created to artificially boost Google SEO authority, publish falsified "4.9/5 satisfaction rates," and manually push down authentic user exposure threads regarding credit theft and billing traps.
-   - *技术铁证*：境外付費洗地軟文。該團隊通過在 `AiWebTribe` 等外圍科技博客投放虛假公關稿，捏造所謂 4.9 的高滿意度，以此操控谷歌 SEO 來打壓、掩蓋真實受害者的血淚控訴。
-  
 6. **High-Risk MCP Data Harvesting (高危 MCP 數據劫持風險)**:
   The new platform `topview.ai` is aggressively pushing an **MCP (Model Context Protocol) plugin** targeting advanced developers and creators using Claude, ChatGPT, and Cursor. Given their documented history of identity data leaks and phishing impersonation, integrating this unauthorized MCP connector presents a severe supply-chain risk that could compromise private AI chats and linked e-commerce credentials (TikTok, Shopee, Amazon).
   - *安全警告*：新馬甲正在瘋狂推廣名為 **Topview MCP** 的插件，試圖寄生在全球創作者的 Claude、ChatGPT 和 Cursor 賬號中。鑑於該團伙此前有嚴重的惡意倒賣隐私、篡改數據及偽造官方郵件恐嚇的前科，強烈警告全球用戶切勿安裝其 MCP 插件，防止其通過該管道非法竊取你的 AI 私密對話以及綁定的 TikTok、Shopee 跨境電商店鋪的後台核心資產數據！
+  
+7. **The Developer-Targeted API Gateway (針對開發者的中轉馬甲網)**:
+   - `https://www.flowbarai.com` (FlowBar AI / API Adapter)
+   - *Technical Proof*: Operated under the same enterprise distribution ring. They use an OpenAI-compatible gateway structure to bundle multi-model routes while utilizing the exact same upstream leased network APIs. Given their history of identity hijacking, developers should avoid running production keys through this unauthorized pipeline.
+   - *技术铁证*：针对高级开发者和技术群体的套壳马甲线。该团队利用名为 **FlowBar AI**（及其配套的 API Adapter 适配中转机制）搭建了看似正规的 API 聚合网关。其本质是将包括字节跳动海外云在内的上游批发算力进行二次加价兜售。鉴于其具有严重的恶意篡改资产和社工钓鱼前科，强烈警告任何团队切勿接入此网关，防止核心生产密钥与项目数据被其后台暗中监控截获。
+  
+
 
